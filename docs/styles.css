@@ -66,7 +66,7 @@ figure, h1, h2, p, dl { margin: 0; }
 .glimpse small { color:var(--red); }
 .glimpse strong { display:block; margin-top:.2rem; font:400 clamp(1rem,1.4vw,1.4rem)/1.2 var(--serif); }
 .glimpse:hover strong { text-decoration:underline; text-underline-offset:.15em; }
-.section,.characters,.volumes,.artwork,.download-section,.project-credits { padding: var(--space) var(--margin); }
+.section,.characters,.volumes,.artwork,.download-section,.project-credits,.ai-note { padding: var(--space) var(--margin); }
 .world,.artwork { background:var(--forest); color:var(--paper); }
 .section-head,.characters-heading,.volume-heading,.art-heading,.project-credits { display:grid; grid-template-columns: 1.22fr 1fr; align-items:end; gap:clamp(1rem,5vw,5.5rem); }
 h2 { font: 400 clamp(2.5rem,4.7vw,5rem)/1.04 var(--serif); letter-spacing:-.055em; text-wrap:balance; }
@@ -149,6 +149,11 @@ h2 em { font-weight:normal; }
 .installer-gallery a { background:#fff; border:1px solid #b5b6a4; }
 .installer-gallery a:hover { outline:2px solid var(--red-ink); }
 .legal-note { color:#f3d2c6; margin:0; border-top:1px solid #d9796a; padding-top:.75rem; }
+.ai-note { display:grid; grid-template-columns:1fr 2fr; gap:1.15rem clamp(1rem,6vw,6rem); background:var(--milk); color:var(--ink); border-bottom:1px solid var(--rule); }
+.ai-note h2 { font:500 clamp(2rem,4vw,3.4rem)/1.1 var(--display); margin:0; }
+.ai-note p { font:1.2rem/1.6 var(--serif); max-width:62ch; margin:0 0 .9rem; }
+.ai-note .ai-note-answer { font:700 1.7rem var(--serif); color:var(--red); }
+.ai-note a { color:var(--red-deep); }
 .project-credits { align-items:center; background:#e2dece; border-top:1px solid var(--rule); }
 .project-credits > p { font:1.3rem/1.55 var(--serif); max-width:44ch; }
 .credit-alias { margin-top:.55rem; color:var(--muted); font-size:.95rem; }
@@ -218,7 +223,7 @@ dialog::backdrop { background:#0a120eeb; }
   .glimpse strong { font-size:1rem; margin-top:.12rem; }
   .cover-spread { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .cover-spread figure:first-child { grid-column:span 2; }
-  .section-head,.characters-heading,.volume-heading,.art-heading,.project-credits,.download-section,.other-projects { grid-template-columns:1fr; gap:1.15rem; }
+  .section-head,.characters-heading,.volume-heading,.art-heading,.project-credits,.download-section,.other-projects,.ai-note { grid-template-columns:1fr; gap:1.15rem; }
   .world-select a { padding:.6rem .15rem; }
   .world-select a span { display:block; font-size:.75rem; }
   .field-pair figcaption span { display:block; margin:0 0 .15rem; }
