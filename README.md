@@ -4,6 +4,14 @@ English fan translation of Capcom's El Dorado Gate for the Sega Dreamcast. All s
 
 Programming / Translation by DinoJesus.
 
+## Is this AI?
+
+**Nope.** For better or worse, all lines were human made. I tried to ensure a level of quality and consistency across all seven volumes equivalent to the writing of *Mega Man Legends*, *Breath of Fire*, and other era-appropriate Capcom releases.
+
+If you see any mistakes, please feel free to notify me on [GitHub](../../issues). I went through the game's script four times on my own, but there are always little mistakes that can creep in.
+
+I'm proud to say this release plays beginning to end like a localized Capcom title. You will not find "All according to keikaku!" in this release.
+
 ## Download
 
 Grab the Windows installer from the [Releases](../../releases/latest) page.
