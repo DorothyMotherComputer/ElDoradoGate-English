@@ -23,7 +23,7 @@ Setup checks every disc, patches copies of them, and verifies the result. Your o
 
 Tested in Flycast.
 
-## Is this AI?
+## Is this script AI-made?
 
 **Nope.** For better or worse, all lines were human made. I tried to ensure a level of quality and consistency across all seven volumes equivalent to the writing of *Mega Man Legends*, *Breath of Fire*, and other era-appropriate Capcom releases.
 
