@@ -166,6 +166,7 @@ h2 em { font-weight:normal; }
 .other-projects .next-project p { flex:0 1 auto; }
 .next-project p + p { margin-top:.8rem; }
 .other-projects a { align-self:flex-start; order:3; color:var(--gold); margin-top:1.1rem; }
+.other-projects .project-status { align-self:flex-start; order:3; color:var(--gold); margin-top:1.1rem; font:700 .8rem/1.4 var(--label); letter-spacing:.14em; text-transform:uppercase; }
 footer { padding:1.7rem var(--margin); background:#111b16; color:var(--paper); display:flex; align-items:center; flex-wrap:wrap; gap:1.4rem 3rem; border-top:1px solid #5d6756; }
 .footer-brand { font:500 1.2rem var(--display); }
 .footer-brand em { display:block; font:italic .9rem var(--serif); color:var(--gold); }
