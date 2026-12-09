@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Addressing the allegations</title>
+<meta name="robots" content="noindex">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:Impact,"Arial Black",sans-serif}
+#stage{position:fixed;inset:0}
+#player,#stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}
+.cap{position:fixed;z-index:2;color:#fff;font-size:clamp(1.8rem,6vw,4.5rem);text-transform:uppercase;letter-spacing:.02em;text-align:center;
+  -webkit-text-stroke:2px #000;text-shadow:3px 3px 0 #000,-2px -2px 0 #000,0 0 18px #000;opacity:0;animation:cycle 18s linear infinite;max-width:90vw}
+.c1{top:8%;left:50%;transform:translateX(-50%) rotate(-3deg)}
+.c2{top:42%;left:6%;transform:rotate(2deg);animation-delay:4.5s}
+.c3{bottom:12%;right:6%;transform:rotate(-2deg);animation-delay:9s}
+.c4{bottom:10%;left:50%;transform:translateX(-50%) rotate(3deg);animation-delay:13.5s;color:#ffe14d}
+@keyframes cycle{0%{opacity:0}2%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+#sound{position:fixed;z-index:3;top:12px;right:12px;font:600 14px system-ui,sans-serif;background:#000a;color:#fff;border:1px solid #fff6;padding:.5rem .8rem;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="stage"><div id="player"></div></div>
+<div class="cap c1">I didn't steal shit</div>
+<div class="cap c2">22,950 rows of text</div>
+<div class="cap c3">0 lines of overlap</div>
+<div class="cap c4">Take your meds</div>
+<button id="sound" type="button">Sound on</button>
+<script>
+var START=57, END=75, player;
+var tag=document.createElement('script'); tag.src='https://www.youtube.com/iframe_api'; document.head.appendChild(tag);
+function onYouTubeIframeAPIReady(){
+  player=new YT.Player('player',{videoId:'mfOsjVT8mlU',
+    playerVars:{autoplay:1,mute:1,start:START,end:END,controls:0,disablekb:1,modestbranding:1,rel:0,playsinline:1,iv_load_policy:3},
+    events:{onReady:function(e){e.target.mute();e.target.seekTo(START,true);e.target.playVideo();},
+            onStateChange:function(e){if(e.data===YT.PlayerState.ENDED){player.seekTo(START,true);player.playVideo();}}}});
+  setInterval(function(){if(player&&player.getCurrentTime&&player.getCurrentTime()>=END-0.15){player.seekTo(START,true);player.playVideo();}},200);
+}
+document.getElementById('sound').onclick=function(){if(!player)return;
+  if(player.isMuted()){player.unMute();player.setVolume(100);this.textContent='Sound off';}else{player.mute();this.textContent='Sound on';}};
+</script>
+</body>
+</html>

@@ -167,6 +167,8 @@ footer { padding:1.7rem var(--margin); background:#111b16; color:var(--paper); d
 .footer-links { display:flex; gap:.5rem 1.15rem; flex-wrap:wrap; }
 .footer-links a,.footer-tech { font-size:.8rem; }
 .footer-tech { margin-left:auto; color:#bbc1b4; }
+.footer-tech .footer-quiet { color:inherit; opacity:.22; font-size:.62rem; text-decoration:none; }
+.footer-tech .footer-quiet:hover { opacity:.7; }
 dialog { background:var(--deep); color:var(--paper); border:1px solid #8b8c72; padding:1rem; width:min(55rem,94vw); max-height:93dvh; }
 dialog::backdrop { background:#0a120eeb; }
 .lightbox-bar,.character-bio-header { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem 1rem; margin-bottom:.9rem; }
