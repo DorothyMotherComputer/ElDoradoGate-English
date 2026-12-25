@@ -1,4 +1,6 @@
-# El Dorado Gate - English Translation
+# El Dorado Gate English Translation Patch (Dreamcast)
+
+**[Project page and download](https://dorothymothercomputer.github.io/ElDoradoGate-English/)**
 
 English fan translation of Capcom's El Dorado Gate for the Sega Dreamcast. All seven volumes.
 
